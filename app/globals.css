@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  min-height: 100%;
+  background: #050507;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.1), transparent 40%),
+    linear-gradient(180deg, #09090b 0%, #050507 100%);
+  color: #f4f4f5;
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1,
+.font-display {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+.glow-text {
+  animation: subtle-glow 3.2s ease-in-out infinite;
+}
+
+@keyframes subtle-glow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 10px rgba(255, 255, 255, 0.14),
+      0 0 24px rgba(255, 255, 255, 0.07);
+  }
+
+  50% {
+    text-shadow:
+      0 0 16px rgba(255, 255, 255, 0.24),
+      0 0 30px rgba(255, 255, 255, 0.12);
+  }
+}
